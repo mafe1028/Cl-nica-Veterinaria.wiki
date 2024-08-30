@@ -10,7 +10,10 @@ El Software de Gestión de Clínica Veterinaria está diseñado para ayudar a la
 
 **Autores:**
 Carlos Santiago Urrego Jimenez, 
-Maria Fernanda Ceballos Otero 
+Maria Fernanda Ceballos Otero
+ 
+**Descripción con funcionalidades** 
+
 Interfaz Gráfica del Usuario (GUI)
 
 **Diseño de Interfaz:**
@@ -23,12 +26,12 @@ Interfaz Gráfica del Usuario (GUI)
 
 **Tecnologías y Herramientas Utilizadas**
 
-Lenguajes de Programación: Java, Python, C# para el desarrollo del software.
+**Lenguaje de Programación:** Java, Python, C# para el desarrollo del software.
 
-IDEs: IntelliJ IDEA, Eclipse (Java), PyCharm, Visual Studio Code (Python), Visual Studio (C#).
+**IDEs:** IntelliJ IDEA, Eclipse (Java), PyCharm, Visual Studio Code (Python), 
 
-Bases de Datos: MySQL, PostgreSQL, SQLite para el almacenamiento de datos.
+**Bases de Datos:** MySQL, para el almacenamiento de datos.
 
-Control de Versiones: Git y servicios como GitHub, GitLab, o Bitbucket para la gestión del código fuente.
+**Control de Versiones:** GitHub, para la gestión del código fuente.
 
-Diseño de Interfaces: Herramientas como Figma o Adobe XD para el diseño de la interfaz de usuario.
+**Diseño de Interfaces:** Herramientas como Figma o Adobe XD para el diseño de la interfaz de usuario.
