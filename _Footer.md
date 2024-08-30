@@ -1,14 +1,16 @@
-### **PetStore Manager**
+# **PetStore Manager**
 
 ### **Descripción**
-El Software de Gestión de Clínica Veterinaria está diseñado para ayudar a las clínicas veterinarias a gestionar de manera eficiente diversos aspectos de su operación. Este sistema ofrece funcionalidades para la administración de productos para mascotas, el control de aseo y peluqueo, el registro de información médica de mascotas, y la administración de inventarios y precios de productos.
+Este software está desarrollado para optimizar la gestión y administración de productos en una tienda especializada en accesorios para mascotas. Sus funcionalidades principales abarcan el control detallado del inventario, la administración de precios, la actualización de la información de productos, así como el seguimiento exhaustivo del historial de compras tanto de los clientes como de sus mascotas.
 
-### **Funcionalidades Principales**
-* **Gestión de Productos para Mascotas:** Añadir, editar y eliminar productos.
-* **Control de Aseo y Peluqueo:** Programar y gestionar citas de aseo y peluqueo.
-* **Registro de Información Médica:** Mantener un historial médico completo para cada mascota.
-* **Administración de Inventarios y Precios:** Controlar el stock de productos y ajustar precios
-* **Informes y Estadísticas:** Generación de informes detallados sobre ventas, inventario y estado de las mascotas.
+***
+
+### **Gestión de Productos**
+* **Añadir Nuevos Productos:** Facilita la incorporación de nuevos artículos al inventario, permitiendo a los usuarios ingresar información detallada como el nombre del producto, categoría, precio, cantidad y otras características relevantes.
+* **Modificar Productos Existentes:** Permite la actualización de datos para productos ya registrados, incluyendo ajustes en el nombre, precio, cantidad disponible y otras especificaciones.
+* **Eliminar Productos:** Proporciona la opción de retirar productos del inventario en caso de que estos ya no estén disponibles.
+
+
 
 **Autores:**
 Carlos Santiago Urrego Jimenez, 
