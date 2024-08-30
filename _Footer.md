@@ -1,14 +1,2 @@
 ### **Descripción**
-**proyecto de Gestión de Clínica Veterinaria. Este software está diseñado para ayudarte a gestionar las tareas diarias en una clínica veterinaria, incluyendo el control de productos, aseo de mascotas, y control médico.**
-
-### **Tabla de Contenidos**
-* Descripción del Proyecto
-* Características
-* Tecnologías Utilizadas
-* Requisitos del Sistema
-* Instalación
-* Uso
-* Estructura del Proyecto
-* Contribuciones
-* Licencia
-* Contacto
+El Software de Gestión de Clínica Veterinaria está diseñado para ayudar a las clínicas veterinarias a gestionar de manera eficiente diversos aspectos de su operación. Este sistema ofrece funcionalidades para la administración de productos para mascotas, el control de aseo y peluqueo, el registro de información médica de mascotas, y la administración de inventarios y precios de productos.
