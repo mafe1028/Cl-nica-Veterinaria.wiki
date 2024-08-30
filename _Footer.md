@@ -8,7 +8,7 @@ El Software de Gestión de Clínica Veterinaria está diseñado para ayudar a la
 * **Administración de Inventarios y Precios:** Controlar el stock de productos y ajustar precios
 * **Informes y Estadísticas:** Generación de informes detallados sobre ventas, inventario y estado de las mascotas.
 
-*Autores: *
+**Autores:**
 Carlos Santiago Urrego Jimenez, 
 Maria Fernanda Ceballos Otero 
 Interfaz Gráfica del Usuario (GUI)
