@@ -13,15 +13,15 @@ Carlos Santiago Urrego Jimenez,
 Maria Fernanda Ceballos Otero 
 Interfaz Gráfica del Usuario (GUI)
 
-Diseño de Interfaz:
+**Diseño de Interfaz:**
 
-Paneles de Navegación: Navegación fácil entre las diferentes secciones del software (mascotas, productos, servicios, etc.).
+**Paneles de Navegación:** Navegación fácil entre las diferentes secciones del software (mascotas, productos, servicios, etc.).
 
-Formularios y Tablas: Formularios para ingresar y editar datos, y tablas para visualizar información en formato organizado.
+**Formularios y Tablas:** Formularios para ingresar y editar datos, y tablas para visualizar información en formato organizado.
 
-Alertas y Notificaciones: Mensajes de alerta para recordatorios, errores y confirmaciones de acciones.
+**Alertas y Notificaciones:** Mensajes de alerta para recordatorios, errores y confirmaciones de acciones.
 
-Tecnologías y Herramientas Utilizadas
+**Tecnologías y Herramientas Utilizadas**
 
 Lenguajes de Programación: Java, Python, C# para el desarrollo del software.
 
