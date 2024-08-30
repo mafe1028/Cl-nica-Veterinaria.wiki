@@ -7,3 +7,28 @@ El Software de Gestión de Clínica Veterinaria está diseñado para ayudar a la
 * **Registro de Información Médica:** Mantener un historial médico completo para cada mascota.
 * **Administración de Inventarios y Precios:** Controlar el stock de productos y ajustar precios
 * **Informes y Estadísticas:** Generación de informes detallados sobre ventas, inventario y estado de las mascotas.
+
+Autores: 
+Carlos Santiago Urrego Jimenez, 
+Maria Fernanda Ceballos Otero 
+Interfaz Gráfica del Usuario (GUI)
+
+Diseño de Interfaz:
+
+Paneles de Navegación: Navegación fácil entre las diferentes secciones del software (mascotas, productos, servicios, etc.).
+
+Formularios y Tablas: Formularios para ingresar y editar datos, y tablas para visualizar información en formato organizado.
+
+Alertas y Notificaciones: Mensajes de alerta para recordatorios, errores y confirmaciones de acciones.
+
+Tecnologías y Herramientas Utilizadas
+
+Lenguajes de Programación: Java, Python, C# para el desarrollo del software.
+
+IDEs: IntelliJ IDEA, Eclipse (Java), PyCharm, Visual Studio Code (Python), Visual Studio (C#).
+
+Bases de Datos: MySQL, PostgreSQL, SQLite para el almacenamiento de datos.
+
+Control de Versiones: Git y servicios como GitHub, GitLab, o Bitbucket para la gestión del código fuente.
+
+Diseño de Interfaces: Herramientas como Figma o Adobe XD para el diseño de la interfaz de usuario.
